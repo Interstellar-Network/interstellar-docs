@@ -12,13 +12,13 @@ sidebar_position: 2
 
 ## Upcoming
 
-- 🟠 Machine Payments Protocol
 - 🟠 x402
+- 🟠 Agent Payments Protocol
+- 🟠 Machine Payments Protocol
 
 ## In Research
 
-- 🔬 AP2
-- 🔬 UCP
+- 🔬 Universal Commerce Protocol
 - 🔬 PayBox
 
 :::info
