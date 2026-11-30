@@ -11,6 +11,6 @@ slug: /
 
 **Just as digital identity became essential for the internet economy, verifiable human intent will become essential for autonomous economies powered by AI agents.**
 
-**Our vision is to make Proof of Human Intent a universal standard for critical digital actions, enabling trusted interaction between humans and machines.** ✨
+**Our vision is to make [Proof of Human Intent](/proof-of-human-intent/overview) a universal standard for critical digital actions, enabling trusted interaction between humans and machines.** ✨
 
 ![Persistence of Vision](/img/Persistence_of_Vision_Slide.png)
