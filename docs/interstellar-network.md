@@ -7,7 +7,7 @@ slug: /
 
 # Interstellar Network
 
-**We believe that human intent will become the most important trust signal of the AI era.**
+**We believe that human intention will become the most important trust signal of the AI era.**
 
 **Just as digital identity became essential for the internet economy, verifiable human intent will become essential for autonomous economies powered by AI agents.**
 

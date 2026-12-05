@@ -14,7 +14,7 @@ For decades, **digital security has been about verifying identity through creden
 
 - **Interface manipulations** trick the user into “confirming” one thing, while the system signs and executes another
 - **Instant settlements** (blockchains, real-time payments) have no rollback window
-- Existing MFAs, biometrics, and passkeys all assume: ***“If the device is authenticated, the action is legitimate.”***
+- Existing MFAs, biometrics, and passkeys all assume: ***“If the session is authenticated, the action is legitimate.”***
 
 ![Human-Centric Intents](/img/Human-Intent_Verification_Slide.png)
 
