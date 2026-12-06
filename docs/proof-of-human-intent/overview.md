@@ -20,11 +20,11 @@ For decades, **digital security has been about verifying identity through creden
 
 ## Proof of Human Intent
 
-Proof of Human Intent makes sure that critical digital actions like financial transactions and account controls cannot get executed unless a **human has cryptographically approved the exact action**.
+Proof of Human Intent makes sure that critical digital actions like financial transactions and account controls cannot get executed unless a **human has cryptographically approved the exact action** on an authentic approval screen.
 
-- **Secure Intent Screen** that UI manipulations cannot silently alter
-- **Short Cognitive Interaction** — embedded into the confirmation screen
-- **Proof of Execution** — the exact action is verified by a decentralized signer network
+- **Secure Intent Screen** that UI manipulations cannot silently change
+- **Short Cognitive Interaction** — embedded into the approval screen
+- **Proof of Execution** — action approval is verified by decentralized signer network
 
 By **making human intent cryptographically verifiable**, PoHI aims to become the trust infrastructure that **enables safe AI adoption, compliant automation and human control at planetary scale**.
 
