@@ -6,7 +6,7 @@ sidebar_position: 3
 
 # vs Authenticators Apps
 
-| Aspect | Authenticators Apps | Interstellar |
+| Aspect | Authenticators Apps | Proof of Human Intent |
 |--------|----------------------------|--------------|
 | **UX: Setup** | Additional app to install; potential new account to create and backup codes to store and remember. | Natively embeddeded into application. |
 | **UX: Validation** | Open a separate app, copy or remember a 6-digit code; re-enter the code within the original screen. 2+ screens. | Single approval screen; enshrined within the original application itself. |

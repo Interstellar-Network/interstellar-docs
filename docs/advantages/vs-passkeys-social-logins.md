@@ -6,7 +6,7 @@ sidebar_position: 2
 
 # vs Passkeys & Social Logins
 
-| Aspect | Passkeys & Social Logins | Interstellar |
+| Aspect | Passkeys & Social Logins | Proof of Human Intent |
 |--------|--------------------------|--------------|
 | **Security: Centralization** | Provider holds [centralized](https://x.com/joenrv/status/1857609397607813171) recovery and sync; provider breach, policy, or account breach affects access. | Recovery and sync lives onchain. |
 | **Security: Phishing** | Prone to [phishing](/proof-of-human-intent/threat-model), malicious connections/approvals, and malware. | Secure even if the wallet or device is compromised; no credentials to steal. |

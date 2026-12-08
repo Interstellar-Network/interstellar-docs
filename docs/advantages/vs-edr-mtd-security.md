@@ -6,7 +6,7 @@ sidebar_position: 4
 
 # vs EDR & MTD Security
 
-| Aspect | EDR & MTD | Interstellar |
+| Aspect | EDR & MTD | Proof of Human Intent |
 |--------|-----------|--------------|
 | **Security: Model** | Detects and responds to threats on the device or network level. | Protects from threats on the human intent level. |
 | **Security: Scope** | Focuses on malware, intrusion, and policy violations on devices and networks. | Protects authorization and signing — even when the session, agent, screen, or device has already been compromised. | 
