@@ -18,7 +18,7 @@ For decades, **digital security has been about verifying identity through creden
 
 ![Human-Centric Intents](/img/Human-Intent_Verification_Slide.png)
 
-## Proof of Human Intent
+## Proof of Human Intent - PoHI
 
 Proof of Human Intent makes sure that critical digital actions like financial transactions and account controls cannot get executed unless a **human has cryptographically approved the exact action** on an authentic approval screen.
 
