@@ -10,7 +10,7 @@ sidebar_position: 1
 
 For decades, **digital security has been about verifying identity through credentials**. But once a session is authenticated, it carries your identity and permissions for whoever, or whatever, holds it. AI agents or malware that can access that session have valid tokens, identity, and permissions to execute irreversible actions. **What they lack is human intent.**
 
-**AI agents & malware now act after login** — draining wallets and triggering irreversible transactions, while security still trusts the authenticated session:
+**AI agents & malware now act after login** — draining accounts and triggering irreversible actions, while security still trusts the authenticated session:
 
 - **Interface manipulations** trick the user into “confirming” one thing, while the system signs and executes another
 - **Instant settlements** (blockchains, real-time payments) have no rollback window
@@ -20,7 +20,7 @@ For decades, **digital security has been about verifying identity through creden
 
 ## Proof of Human Intent - PoHI
 
-Proof of Human Intent makes sure that critical digital actions like financial transactions and account controls cannot get executed unless a **human has cryptographically approved the exact action** on an authentic approval screen.
+Proof of Human Intent makes sure that critical digital actions like financial transactions and account controls cannot get executed unless a **human has cryptographically approved the exact action on an authentic approval screen**.
 
 - **Secure Intent Screen** that UI manipulations cannot silently change
 - **Short Cognitive Interaction** — embedded into the approval screen
