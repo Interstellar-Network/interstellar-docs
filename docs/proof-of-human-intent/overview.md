@@ -29,7 +29,7 @@ Proof of Human Intent makes sure that critical digital actions like financial tr
 By **making human intent cryptographically verifiable**, PoHI aims to become the trust infrastructure that **enables safe AI adoption, compliant automation and human control at planetary scale**.
 
 <iframe
-  title="Interstellar Network overview presentation"
+  title="INTERSTELLAR NETWORK overview presentation"
   src="https://docs.google.com/presentation/d/e/2PACX-1vTSytn5V9tT17n1LEzG6uIU52DS7zyk_7g3b8d9-pZKyVtsQ89es5J9JSC6plwj9rD1nRI0xS_tbR2Z/pubembed?start=false&loop=false&delayms=3000"
   frameBorder="0"
   width="100%"

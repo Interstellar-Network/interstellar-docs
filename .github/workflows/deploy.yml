@@ -1,4 +1,4 @@
-name: Deploy Interstellar Docs to GitHub Pages
+name: Deploy INTERSTELLAR Docs to GitHub Pages
 
 on:
   push:

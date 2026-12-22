@@ -37,7 +37,7 @@ This creates a **channel that humans can perceive and decode**.
 - **Human eyes see the real image** when flipping quickly
 - **Each book is one-time use and randomized**
 
-## Interstellar's Dynamic Visual Cryptography
+## INTERSTELLAR's Dynamic Visual Cryptography
 
 This is how **Interstellar leverages human persistence of vision** with a basic visual cryptography scheme.
 

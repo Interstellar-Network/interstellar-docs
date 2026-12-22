@@ -15,7 +15,7 @@ A garbled circuit is a **cryptographic obfuscation technique** and algorithm tha
 - Inputs and outputs are garbled values — 128-bit tokens indistinguishable from random, with a secret semantic value of 0 or 1 known only by the nodes
 - Each boolean operator is implemented in the circuit by an encrypted truth table, decrypted by its respective garbled-value inputs
 
-## Interstellar Garbled Circuits
+## INTERSTELLAR Garbled Circuits
 
 **Interstellar has developed a new garbling scheme implementation from scratch**, based on the following whitepapers:
 

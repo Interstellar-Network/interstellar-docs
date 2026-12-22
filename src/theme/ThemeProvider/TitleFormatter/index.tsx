@@ -5,11 +5,11 @@ import type {Props} from '@theme/ThemeProvider/TitleFormatter';
 type FormatterProp = ComponentProps<typeof TitleFormatterProvider>['formatter'];
 
 // Docusaurus appends " | {site title}" to every tab. The landing page
-// (front matter title "Interstellar Network") should show only
-// "Interstellar | Docs", without that suffix.
+// (front matter title "INTERSTELLAR NETWORK") should show only
+// "INTERSTELLAR | Docs", without that suffix.
 const formatter: FormatterProp = (params) => {
-  if (params.title?.trim() === 'Interstellar Network') {
-    return 'Interstellar | Docs';
+  if (params.title?.trim() === 'INTERSTELLAR NETWORK') {
+    return 'INTERSTELLAR | Docs';
   }
   return params.defaultFormatter(params);
 };

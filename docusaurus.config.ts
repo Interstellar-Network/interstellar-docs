@@ -3,7 +3,7 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
-  title: 'Interstellar Docs',
+  title: 'INTERSTELLAR Docs',
   tagline: 'Proof of Human Intent',
   favicon: 'img/Interstellar_Favicon_Black.png',
 
@@ -53,7 +53,7 @@ const config: Config = {
       {
         name: 'description',
         content:
-          'Documentation for Interstellar | Human approval for high-risk actions across blockchains, payment rails, agentic applications...',
+          'Documentation for INTERSTELLAR | Human approval for high-risk actions across blockchains, payment rails, agentic applications...',
       },
     ],
     colorMode: {
@@ -63,7 +63,7 @@ const config: Config = {
     },
     navbar: {
       logo: {
-        alt: 'Interstellar',
+        alt: 'INTERSTELLAR',
         src: 'img/Interstellar_Logo.svg',
         href: 'https://interstellar.network',
         target: '_blank',
@@ -73,7 +73,7 @@ const config: Config = {
           type: 'docSidebar',
           sidebarId: 'networkSidebar',
           position: 'left',
-          label: 'Interstellar Network',
+          label: 'INTERSTELLAR NETWORK',
         },
         {
           href: 'mailto:contact@interstellar.network',
