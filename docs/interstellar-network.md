@@ -1,11 +1,11 @@
 ---
-title: INTERSTELLAR NETWORK
+title: INTERSTELLAR
 description: Interstellar pioneers verifiable human intent. Welcome to a world that enables safe AI adoption, compliant automation and human control at planetary scale.
 sidebar_position: 1
 slug: /
 ---
 
-# INTERSTELLAR NETWORK
+# INTERSTELLAR
 
 **We believe that human intention will become the most important trust signal of the AI era.**
 

@@ -1,6 +1,6 @@
 # INTERSTELLAR Docs
 
-Documentation site for [INTERSTELLAR NETWORK](https://interstellar.network), built with [Docusaurus](https://docusaurus.io/).
+Documentation site for [INTERSTELLAR](https://interstellar.network), built with [Docusaurus](https://docusaurus.io/).
 
 **Live:** [docs.interstellar.network](https://docs.interstellar.network)
 

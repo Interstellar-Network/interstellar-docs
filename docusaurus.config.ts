@@ -73,7 +73,7 @@ const config: Config = {
           type: 'docSidebar',
           sidebarId: 'networkSidebar',
           position: 'left',
-          label: 'INTERSTELLAR NETWORK',
+          label: 'INTERSTELLAR',
         },
         {
           href: 'mailto:contact@interstellar.network',
