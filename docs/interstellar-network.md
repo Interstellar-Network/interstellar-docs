@@ -9,7 +9,7 @@ slug: /
 
 **We believe that human intention will become the most important trust signal of the AI era.**
 
-**Just as digital identity became essential for the internet economy, verifiable human intent will become essential for autonomous economies powered by AI agents.**
+**Just as digital credentials became essential for the internet economy, verifiable human intent will become essential for autonomous economies powered by AI agents.**
 
 **Our vision is to make [Proof of Human Intent](/proof-of-human-intent/overview) (PoHI) a universal standard for critical digital actions, enabling trusted interaction between humans and machines.** ✨
 
